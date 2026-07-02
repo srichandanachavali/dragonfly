@@ -1,0 +1,43 @@
+# TODO Summary
+
+_Last scanned: 2026-07-02_
+
+- `tools\packaging\osrepos\scripts\fetch-releases.py:56` — # TODO retry logic
+- `tools\packaging\osrepos\scripts\fetch-releases.py:86` — # TODO retry logic
+- `tests\dragonfly\acl_family_test.py:22` — # TODO consider printing to lowercase
+- `tests\dragonfly\acl_family_test.py:306` — # TODO(fix): acl context should be immutable while the script is running. This requires
+- `tests\dragonfly\cluster_test.py:1604` — # TODO: add a test that mixes huge and small values, see
+- `tests\dragonfly\cluster_test.py:2057` — # TODO: We can't compare the post-loaded data as is, because it might have changed by now.
+- `tests\dragonfly\cluster_test.py:2846` — # TODO: improve the migration conrrectness by running the seeder capture on slot range (requiers changes in capture script).
+- `tests\dragonfly\cluster_test.py:2904` — # TODO: I believe that changing the seeder to generate pipeline command only on specific slot will fix the problem
+- `tests\dragonfly\conftest.py:330` — # TODO: Investigate spurious open connection with cluster client
+- `tests\dragonfly\conftest.py:332` — # TODO: Investigate adding fine grain control over the pool by
+- `tests\dragonfly\connection_test.py:515` — # TODO: I am not how to customize the max connections for the pool.
+- `tests\dragonfly\connection_test.py:664` — # TODO(#7505): add enable_resp_io_loop_v2=true once V2 flush density improves.
+- `tests\dragonfly\connection_test.py:708` — # TODO(#7505): tighten multi_limit for V2 once flush density improves.
+- `tests\dragonfly\connection_test.py:720` — # TODO(#7505): tighten this limit once V2 flush aggregation improves.
+- `tests\dragonfly\instance.py:456` — # TODO (abhijat) fix version once feature released
+- `tests\dragonfly\replication_test.py:293` — # assert info["total_journal_omits"] > 0 # TODO: Even with large key number it doesn't fire sometimes
+- `tests\dragonfly\replication_test.py:944` — # TODO next Z-tests won't work with no-point-in-time replication
+- `tests\dragonfly\replication_test.py:1644` — # TODO remove try block when we no longer shut down master after take over
+- `tests\dragonfly\replication_test.py:1833` — # TODO investigate why and remove with_ca_tls_clients_args
+- `tests\dragonfly\search_test.py:1287` — # TODO: Uncomment after fixing GeoIndex::RadiusSearch to sort results
+- `tests\dragonfly\search_test.py:1310` — # TODO: Uncomment after fixing GeoIndex::RadiusSearch to sort results
+- `tests\dragonfly\search_test.py:1337` — # TODO: Uncomment after fixing GeoIndex::RadiusSearch to sort results
+- `tests\dragonfly\snapshot_test.py:890` — # TODO: investigate why it sometimes exceeds the expected limit.
+- `tests\dragonfly\snapshot_test.py:906` — # TODO: investigate high error margin.
+- `tests\dragonfly\utility.py:405` — # TODO: Implement COPY in Dragonfly.
+- `tests\dragonfly\utility.py:599` — # TODO: support multiple databases
+- `tests\fakeredis\test\test_hypothesis\base.py:196` — # # TODO: all expiry-related commands
+- `tests\fakeredis\test\test_hypothesis\base.py:206` — # TODO: find a better solution to sort instability than throwing
+- `tests\fakeredis\test\test_hypothesis\test_connection.py:7` — # TODO: tests for select
+- `tests\fakeredis\test\test_hypothesis\test_list.py:15` — # TODO: blocking commands
+- `tests\fakeredis\test\test_hypothesis\test_server.py:14` — # TODO: real redis raises an error if there is a save already in progress.
+- `tests\fakeredis\test\test_hypothesis\test_server.py:19` — # TODO: result is non-deterministic
+- `tests\fakeredis\test\test_hypothesis\test_zset.py:26` — zset_no_score_commands = (  # TODO: test incr
+- `tests\fakeredis\test\test_hypothesis\test_zset.py:100` — # TODO: zscan, zpopmin/zpopmax, bzpopmin/bzpopmax, probably more
+- `tests\fakeredis\test\test_mixins\test_list_commands.py:524` — @pytest.mark.unsupported_server_types("dragonfly")  # TODO Should this be supported?
+- `tests\fakeredis\test\test_mixins\test_scripting.py:552` — @pytest.mark.xfail  # TODO
+- `tests\fakeredis\test\test_mixins\test_sortedset_commands.py:1052` — @pytest.mark.unsupported_server_types("dragonfly")  # TODO causes a crash!
+- `tests\fakeredis\test\test_mixins\test_sortedset_commands.py:1065` — @pytest.mark.unsupported_server_types("dragonfly")  # TODO Hang server
+- `tests\fakeredis\test\test_mixins\test_streams_commands.py:459` — # TODO groups keep ids of deleted messages
